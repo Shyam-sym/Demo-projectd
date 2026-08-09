@@ -1,0 +1,1 @@
+package com.som.bank.srhr.repository; import com.som.bank.srhr.model.SrhrExecutionRequest; import java.math.BigDecimal; public interface SrhrRepository{int markPending(SrhrExecutionRequest r,String status);int success(SrhrExecutionRequest r,String status,BigDecimal amount);int failure(SrhrExecutionRequest r,String status,int error);}

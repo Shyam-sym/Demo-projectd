@@ -1,0 +1,3 @@
+package com.som.bank.srhr.model;
+import java.math.BigDecimal;
+public class AadeshResult { public enum Status{SUCCESS,FAILURE,ACCEPTED,UNKNOWN} private Status status; private int errorCode; private BigDecimal recoveredAmount; private String externalReference; public Status getStatus(){return status;} public void setStatus(Status v){status=v;} public int getErrorCode(){return errorCode;} public void setErrorCode(int v){errorCode=v;} public BigDecimal getRecoveredAmount(){return recoveredAmount;} public void setRecoveredAmount(BigDecimal v){recoveredAmount=v;} public String getExternalReference(){return externalReference;} public void setExternalReference(String v){externalReference=v;} }
